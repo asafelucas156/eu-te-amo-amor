@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Eu Te Amo, Bianca ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #ff4d6d, #ff9a9e);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            max-width: 360px;
+            width: 90%;
+        }
+
+        img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        #amor {
+            font-size: 1.4em;
+            margin: 20px 0;
+            min-height: 60px;
+        }
+
+        button {
+            background: white;
+            color: #ff2e63;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 30px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #ffe1ea;
+        }
+
+        .coracao {
+            font-size: 2em;
+            margin-top: 10px;
+            animation: pulsar 1s infinite;
+        }
+
+        @keyframes pulsar {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <img src="bianca.jpg" alt="Nós dois ❤️">
+    <h1>Bianca ❤️</h1>
+    <div id="amor">Clica no botão 👇</div>
+    <button onclick="mostrarAmor()">Eu te amo 💖</button>
+    <div class="coracao">💘</div>
+</div>
+
+<script>
+    const mensagens = [
+        "Eu te amo mais do que qualquer coisa ❤️",
+        "Eu te amo hoje, amanhã e sempre 💕",
+        "Eu te amo do tamanho do universo ✨",
+        "Eu te amo e escolheria você mil vezes 😍",
+        "Eu te amo com todo meu coração 💘",
+        "Eu te amo pra vida inteira 💍",
+        "Eu te amo mais a cada dia 🥰",
+        "Eu te amo, Bianca ❤️"
+    ];
+
+    function mostrarAmor() {
+        const aleatoria = Math.floor(Math.random() * mensagens.length);
+        document.getElementById("amor").innerText = mensagens[aleatoria];
+    }
+</script>
+
+</body>
+</html>
